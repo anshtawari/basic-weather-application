@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+    <div class="display-window" >
+        <div class="header">
+            <input type="text" placeholder="Search City" class="city-input">
+            <i class="fa-solid fa-magnifying-glass search-btn"></i>
+        </div>
+        <div class="weather-info" style="display:none">
+            <div class="location-data">
+                <div class="location">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <h4 class="location-text">Delhi</h4>
+                </div>
+                <h5 class="location-datetext">Thu 14 Aug</h5>
+            </div>
+            <div class="weather-summary">
+                <img class="weather-summry-img" id="summary-image" src="assets/cloud.png" alt="the cloudy img">
+                <div class="summary-detail">
+                    <h2 class="temp-txt">32°C</h2>
+                    <h3 class="condition-txt">Clouds</h3>
+                </div>
+            </div>
+            <div class="whether-condition-container">
+                <div class="condition-item">
+                    <i class="fa-solid fa-droplet condition-icon"></i>
+                    <div class="condition-info">
+                        <h5 >Humidity</h5>
+                        <h5 class="humidityValue-txt">55%</h5>
+                    </div>
+                </div>
+                <div class="condition-item">
+                    <i class="fa-solid fa-wind condition-icon"></i>
+                    <div class="condition-info">
+                        <h5>Wind Speed</h5>
+                        <h5 class="windSpeed-txt">55%</h5>
+                    </div>
+                </div>
+            </div>
+            <div class="forcast-item-container">
+                <div class="forcast-item">
+                    <h5 class="forcast-item-date">16sept</h5>
+                    <img src="assets\snow.jpg" class="forcast-item-img">
+                    <h5 class="forcast-item-temp">35C</h5>
+                </div>
+                 <div class="forcast-item">
+                    <h5 class="forcast-item-date">16sept</h5>
+                    <img src="assets\snow.jpg" class="forcast-item-img">
+                    <h5 class="forcast-item-temp">35C</h5>
+                </div>
+                 <div class="forcast-item">
+                    <h5 class="forcast-item-date">16sept</h5>
+                    <img src="assets\snow.jpg" class="forcast-item-img">
+                    <h5 class="forcast-item-temp">35C</h5>
+                </div>
+                 <div class="forcast-item">
+                    <h5 class="forcast-item-date">16sept</h5>
+                    <img src="assets\snow.jpg" class="forcast-item-img">
+                    <h5 class="forcast-item-temp">35C</h5>
+                </div>
+            </div>
+        </div>
+        <section class="search-city section-msg" >
+            <img src="assets/404.png" alt="insert 404 image here" class="serch-message-img">
+            <div>
+                <h1>Search City</h1>
+                <h4 class="regular-text">
+                    Search the whether condition of your city
+                </h4>
+            </div>
+        </section>
+        <section class="not-found section-msg" style="display:none">
+            <img src="assets/not-found.png" alt="insert 404 image here" class="serch-message-img">
+            <div>
+                <h1>Search City</h1>
+                <h4 class="regular-text">
+                    Search the whether condition of your city
+                </h4>
+            </div>
+        </section> 
+        <div>
+            <button class="getLoc-btn"> Get location</button>
+        </div>
+    </div>
+</body>
+
+</html>
